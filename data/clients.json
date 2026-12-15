@@ -1,0 +1,29 @@
+{
+  "realm": {
+    "name": "Realm",
+    "url": "https://realmhome.com/",
+    "logo": "assets/clients/realm.svg",
+    "logo_width": 85,
+    "logo_height": 36,
+    "description": "Realm helps homeowners turn renovation ideas into practical plans. Its service pairs dedicated renovation advisors with vetted contractors, bringing project scope, budget, pricing, and potential return on investment into the same conversation. From comparing bids to planning a remodel, Realm combines human guidance with data to make a complex home project easier to navigate.",
+    "logo_source": "https://realmhome.com/site-assets/673516f8d52ff4025ce7da04/678169cbd45d6d7967dcb235_realm_logo_ci.svg"
+  },
+  "nos": {
+    "name": "NOS",
+    "url": "https://www.nos.pt/",
+    "logo": "assets/clients/nos.svg",
+    "logo_width": 96,
+    "logo_height": 52,
+    "description": "NOS connects homes and businesses across Portugal through mobile, internet, television, and entertainment services. Its offering spans the networks people rely on every day and the digital services they use to manage them. Service reliability, relevant offers, and long-term customer relationships are central to that business.",
+    "logo_source": "https://www.nos.pt/content/dam/nos/assets/logos/logo-nos.svg"
+  },
+  "solar-monkey": {
+    "name": "Solar Monkey",
+    "url": "https://solarmonkey.io/",
+    "logo": "assets/clients/solar-monkey.svg",
+    "logo_width": 526,
+    "logo_height": 121,
+    "description": "Solar Monkey builds software for energy installers, bringing solar design, yield calculations, product comparisons, and customer quotations into a single workflow. Installers can explore options for solar panels, batteries, and heat pumps, then turn technical calculations into clear proposals. It connects the engineering of an energy system with the practical task of helping a customer choose.",
+    "logo_source": "https://solarmonkey.io/#solar_monkey_wordmark"
+  }
+}

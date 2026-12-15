@@ -1,0 +1,111 @@
+{
+  "stripe": {
+    "name": "Stripe",
+    "url": "https://stripe.com/",
+    "role": "Payments",
+    "logo": "assets/integrations/stripe.svg",
+    "logo_width": 60,
+    "logo_height": 25,
+    "logo_source": "https://stripe.com/"
+  },
+  "google-analytics": {
+    "name": "Google Analytics",
+    "url": "https://marketingplatform.google.com/about/analytics/",
+    "role": "Web analytics",
+    "logo": "assets/integrations/google-analytics.svg",
+    "logo_width": 192,
+    "logo_height": 192,
+    "logo_source": "https://www.gstatic.com/analytics-suite/header/suite/v2/ic_analytics.svg"
+  },
+  "salesforce": {
+    "name": "Salesforce",
+    "url": "https://www.salesforce.com/",
+    "role": "CRM",
+    "logo": "assets/integrations/salesforce.svg",
+    "logo_width": 206,
+    "logo_height": 144,
+    "logo_source": "https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2024/11/logo-salesforce.svg"
+  },
+  "segment": {
+    "name": "Segment",
+    "url": "https://segment.com/",
+    "role": "Customer events",
+    "logo": "assets/integrations/segment.svg",
+    "logo_width": 32,
+    "logo_height": 32,
+    "logo_source": "https://d1gi394wp2tyv2.cloudfront.net/app/hashed-v6.1/static/svg/favicon.5bd0a77c.svg"
+  },
+  "gong": {
+    "name": "Gong.io",
+    "url": "https://www.gong.io/",
+    "role": "Sales conversations",
+    "logo": "assets/integrations/gong.svg",
+    "logo_width": 117,
+    "logo_height": 42,
+    "logo_source": "https://cdn.sanity.io/images/ww20clc6/production/0b50133901322a215dfcf2f3311fc378ffdaacd6-117x42.svg"
+  },
+  "salesloft": {
+    "name": "Salesloft",
+    "url": "https://www.salesloft.com/",
+    "role": "Sales engagement",
+    "logo": "assets/integrations/salesloft.svg",
+    "logo_width": 118,
+    "logo_height": 26,
+    "logo_source": "https://www.salesloft.com/images/rebrand/header/salesloft-logo-dark.svg"
+  },
+  "iterable": {
+    "name": "Iterable",
+    "url": "https://iterable.com/",
+    "role": "Customer engagement",
+    "logo": "assets/integrations/iterable.svg",
+    "logo_width": 135,
+    "logo_height": 20,
+    "dark_background": true,
+    "logo_source": "https://iterable.com/wp-content/uploads/2026/04/iterable-logo-light.svg"
+  },
+  "cloudflare": {
+    "name": "Cloudflare",
+    "url": "https://www.cloudflare.com/",
+    "role": "Traffic & security",
+    "logo": "assets/integrations/cloudflare.svg",
+    "logo_width": 66,
+    "logo_height": 30,
+    "logo_source": "https://www.cloudflare.com/"
+  },
+  "sendgrid": {
+    "name": "SendGrid",
+    "url": "https://www.twilio.com/en-us/sendgrid",
+    "role": "Email delivery",
+    "logo": "assets/integrations/sendgrid.svg",
+    "logo_width": 64,
+    "logo_height": 64,
+    "logo_source": "https://www.vectorlogo.zone/logos/sendgrid/sendgrid-icon.svg"
+  },
+  "twilio": {
+    "name": "Twilio",
+    "url": "https://www.twilio.com/",
+    "role": "SMS & communications",
+    "logo": "assets/integrations/twilio.svg",
+    "logo_width": 133,
+    "logo_height": 48,
+    "logo_source": "https://www.twilio.com/content/dam/twilio-com/core-assets/customer-logos/t-z/twilio.svg"
+  },
+  "google-calendar": {
+    "name": "Google Calendar",
+    "url": "https://workspace.google.com/products/calendar/",
+    "role": "Sales meetings",
+    "logo": "assets/integrations/google-calendar.png",
+    "logo_width": 96,
+    "logo_height": 96,
+    "logo_source": "https://www.gstatic.com/images/branding/product/2x/calendar_2020q4_48dp.png"
+  },
+  "gmail": {
+    "name": "Gmail",
+    "url": "https://workspace.google.com/products/gmail/",
+    "role": "Email",
+    "logo": "assets/integrations/gmail.png",
+    "logo_width": 96,
+    "logo_height": 96,
+    "logo_source": "https://www.gstatic.com/images/branding/product/2x/gmail_2020q4_48dp.png"
+  }
+}

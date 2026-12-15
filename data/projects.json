@@ -1,0 +1,365 @@
+[
+  {
+    "id": "stock-movement-prediction",
+    "title": "Quantitative investment strategy",
+    "category": "predictive",
+    "sector": "Quantitative finance",
+    "dates": "2026",
+    "organization": "Upper Delta",
+    "description": "A profitable investment strategy running with live funds, combining predictive models with market signals, company fundamentals, and earnings information.",
+    "result": "Profitable investment strategy running with live funds.",
+    "tags": [
+      "Quantitative investing",
+      "Predictive modeling",
+      "Financial data",
+      "Python"
+    ],
+    "challenge": "Develop a profitable investment strategy from financial information spread across multiple providers and formats, and bring it into use with live capital. The work needed to connect predictive modeling with the data collection and trading infrastructure required for ongoing investment decisions.",
+    "approach": [
+      "Combined technical indicators and proprietary datasets with financial statements, earnings reports, and earnings-call information to predict stock movements. The strategy brought market behavior and company fundamentals into the investment decision process.",
+      "Integrated multiple third-party market data providers and built automated ingestion pipelines around a scalable data lake. This supporting infrastructure consolidated, processed, and maintained the structured and unstructured information used by the strategy.",
+      "Connected the predictive models with automated trading infrastructure to run the strategy with live funds. The work covered the investment strategy and the operational data flow needed to put its decisions into practice."
+    ],
+    "outcomes": [
+      "Developed a profitable investment strategy combining market, company, and earnings data.",
+      "Running with live funds.",
+      "Built automated data ingestion and trading infrastructure to support the strategy’s ongoing operation."
+    ],
+    "source": "cv",
+    "client": "An undisclosed investment fund with dedicated traders looking to transform their manual investment strategy into automated trading."
+  },
+  {
+    "id": "marketplace-matching",
+    "title": "AI agents for marketplace matching",
+    "category": "agents",
+    "sector": "Marketplace",
+    "dates": "2025",
+    "organization": "Upper Delta",
+    "description": "An AI matching workflow that retrieves contractors by location and experience, assesses their fit, and drafts proposals for clients and contractors.",
+    "result": "Contractor retrieval, LLM-based ranking, and proposal drafting connected in one workflow.",
+    "tags": [
+      "AI agents",
+      "LLMs",
+      "Retrieval",
+      "OpenAI API"
+    ],
+    "challenge": "Help a marketplace identify contractors suited to a client’s requirements and turn those matches into relevant proposals. The approach needed to account for practical criteria, including location and experience, alongside the fit between a contractor and a particular opportunity.",
+    "approach": [
+      "Worked with the product team to develop a matching workflow with two stages: retrieving contractors by location and experience, then using LLM match scores to rerank the candidates. This combined concrete selection criteria with an assessment of suitability for the opportunity.",
+      "Connected matching with proposal drafting for both clients and contractors. The workflow carried the assessment through to communication, producing drafts informed by the match rather than treating proposal writing as a separate task."
+    ],
+    "outcomes": [
+      "Delivered contractor retrieval based on location and relevant experience.",
+      "Added LLM-based match scoring and reranking to assess candidate fit.",
+      "Integrated proposal drafting for both sides of the marketplace."
+    ],
+    "source": "cv",
+    "client_id": "realm",
+    "additional_categories": [
+      "recommendations"
+    ]
+  },
+  {
+    "id": "sales-ai-workflows",
+    "title": "AI-assisted sales workflows",
+    "category": "agents",
+    "sector": "Sales operations",
+    "dates": "2024–2025",
+    "organization": "Upper Delta",
+    "description": "An AI concierge that brings customer conversations and CRM activity together to update records, prioritize follow-up, and support sales teams through Slack and in-product chat.",
+    "result": "Customer context connected to CRM updates, work prioritization, and scheduling actions.",
+    "tags": [
+      "AI agents",
+      "API integration",
+      "AI evaluation",
+      "LLMs"
+    ],
+    "challenge": "Customer activity was spread across calls, email threads, messages, and CRM records. The project needed to bring that context into a workflow that could maintain records and help human teams decide what to do next.",
+    "approach": [
+      "Built a concierge assistant incorporating call transcripts, multi-party emails, SMS, push notifications, and CRM data. Combining these inputs gave the assistant context from customer conversations as well as the information already held in operational systems.",
+      "Developed workflows to maintain CRM records, prioritize work for human teams, and suggest next steps. The assistant used the customer context to support both record keeping and follow-up decisions.",
+      "Connected the assistant to Slack and in-product chat, with support for actions such as call scheduling. This made the workflow accessible through interfaces used by the teams handling the customer relationship."
+    ],
+    "outcomes": [
+      "Brought customer communications and CRM data into a shared assistant workflow.",
+      "Automated CRM maintenance and supported work prioritization and next-step suggestions.",
+      "Enabled sales assistance and scheduling actions through Slack and in-product chat."
+    ],
+    "source": "cv",
+    "client_id": "realm",
+    "integrations": {
+      "services": [
+        "salesforce",
+        "gong",
+        "salesloft",
+        "sendgrid",
+        "twilio"
+      ],
+      "description": [
+        "Connected Salesforce CRM data with call conversations from Gong.io and sales activity from Salesloft. This gave the assistant customer context across both records and interactions when maintaining the CRM, prioritizing follow-up, and suggesting next steps.",
+        "SendGrid and Twilio integrations brought email and messaging activity into the same workflow, connecting those channels with the assistant’s view of the customer relationship."
+      ],
+      "placement": "work"
+    }
+  },
+  {
+    "id": "aws-data-lake",
+    "title": "AWS data lake",
+    "category": "data",
+    "sector": "Data infrastructure",
+    "dates": "2021–2025",
+    "organization": "Upper Delta",
+    "description": "An AWS data lake connecting business systems, product activity, and external data, with bulk and streaming pipelines serving product, operations, analytics, and AI.",
+    "result": "A shared data platform supporting both operational workflows and analytical use cases.",
+    "tags": [
+      "AWS",
+      "S3 & Athena",
+      "Airflow",
+      "Python & SQL"
+    ],
+    "challenge": "Support several business functions with data arriving from brokers, SaaS tools, operational systems, and APIs. The platform needed to accommodate different ingestion patterns and prepare the data for both operational use and analysis.",
+    "approach": [
+      "Designed and implemented an AWS data lake to bring together data brokers, product usage, SaaS services, operational logs, and APIs. The architecture supported bulk ingestion alongside streaming, accommodating both larger data deliveries and continuously arriving activity.",
+      "Built, maintained, and optimized cleanup and transformation pipelines to prepare data for operational workflows, analytics, and AI. The integrations connected the shared data foundation with the systems used across the business."
+    ],
+    "outcomes": [
+      "Delivered a shared AWS data lake serving product, operations, analytics, and AI functions.",
+      "Supported bulk and streaming ingestion from internal systems and external providers.",
+      "Implemented and maintained data cleanup and transformation pipelines for operational and analytical requirements."
+    ],
+    "source": "cv",
+    "client_id": "realm",
+    "integrations": {
+      "services": [
+        "google-analytics",
+        "segment",
+        "cloudflare",
+        "salesforce",
+        "stripe",
+        "gong",
+        "salesloft",
+        "google-calendar",
+        "iterable",
+        "sendgrid",
+        "twilio",
+        "gmail"
+      ],
+      "description": [
+        "Google Analytics, Segment, and Cloudflare supplied traffic, web analytics, product usage, and operational context.",
+        "Salesforce and Stripe brought CRM and payment information into the lake, connecting customer records with payment activity.",
+        "Gong.io and Salesloft added sales conversation and engagement data, while Google Calendar contributed sales meeting information.",
+        "Iterable, SendGrid, and Twilio provided customer engagement, email, and messaging activity, with Gmail adding email correspondence."
+      ],
+      "placement": "work"
+    }
+  },
+  {
+    "id": "property-valuation",
+    "title": "Automated property valuation",
+    "category": "predictive",
+    "sector": "Real estate",
+    "dates": "2021–2022",
+    "organization": "Upper Delta",
+    "description": "A nationwide automated valuation model covering more than 140 million US properties, with daily revaluation, updates as new data arrives, and what-if scenarios for renovation advice.",
+    "result": "Daily revaluation of more than 140 million US properties, with accuracy competitive with leading industry providers.",
+    "tags": [
+      "Predictive modeling",
+      "PostgreSQL",
+      "ML pipelines",
+      "MLOps"
+    ],
+    "challenge": "Support a renovation advisory business with property valuations at national scale. The system needed to keep estimates current as underlying data changed and support what-if scenarios to help assess potential renovations.",
+    "approach": [
+      "Developed an in-house automated valuation model that brought together tax records, census information, building permits, and satellite data. The work covered the full model lifecycle: development, deployment, monitoring, and ongoing improvement.",
+      "Built the valuation pipeline to operate at two cadences: a daily re-evaluation of the entire covered US property population, and real-time updates when underlying data changed. This kept nationwide coverage and individual property updates within the same production system.",
+      "Extended the model beyond current-value estimates with what-if scenarios for potential renovations. These simulations connected property valuation with the client’s core advisory service, helping assess how proposed improvements could affect a property’s value."
+    ],
+    "outcomes": [
+      "Re-evaluated more than 140 million US properties every day, covering the full property population served by the system.",
+      "Refreshed valuations in real time when underlying property data changed.",
+      "Achieved valuation accuracy competitive with leading industry providers.",
+      "Enabled renovation scenario analysis as part of the client’s primary advisory product."
+    ],
+    "source": "cv",
+    "client_id": "realm"
+  },
+  {
+    "id": "telecom-service-quality",
+    "title": "Telecom service quality prediction",
+    "category": "predictive",
+    "sector": "Telecommunications",
+    "dates": "2020",
+    "organization": "Upper Delta",
+    "description": "A service quality monitoring and prediction system using network telemetry and device logs to identify internet and TV problems across more than two million telecom devices.",
+    "result": "98% of surveyed customers flagged by the system confirmed service issues.",
+    "tags": [
+      "Anomaly detection",
+      "PySpark",
+      "Java",
+      "Distributed computing"
+    ],
+    "challenge": "Identify customers experiencing service degradation, or likely to experience it, across a telecom network serving more than two million devices. The challenge was to connect technical network signals with the problems customers encountered in their internet and TV service.",
+    "approach": [
+      "Combined low-level transmission metrics, including signal-to-noise ratio, pathloss, and error rates, with network information such as IP availability, topology, throughput, and latency. Semi-structured logs from devices and management infrastructure added another view of network behavior.",
+      "Used anomaly detection alongside predictive algorithms to identify current and emerging service problems. PySpark handled the volume of data through cluster processing, with targeted Java implementations for additional optimization.",
+      "Connected model findings with engineering investigation and customer validation. Distinct patterns were passed to the engineering team to address, while a survey contacted customers identified as likely to be experiencing problems."
+    ],
+    "outcomes": [
+      "Monitored and analyzed service quality across more than two million telecom devices.",
+      "98% of surveyed customers identified by the system confirmed the service issues.",
+      "Identified network patterns that were relayed to the engineering team for corrective work."
+    ],
+    "source": "cv-showcase",
+    "client_id": "nos"
+  },
+  {
+    "id": "rooftop-solar-detection",
+    "title": "Rooftop solar site detection",
+    "category": "predictive",
+    "sector": "Renewable energy",
+    "dates": "2020–2021",
+    "organization": "Upper Delta",
+    "description": "A computer vision solution combining satellite imagery and building footprints to identify rooftop locations suitable for solar panels.",
+    "result": "Initial milestone delivered in two weeks, outperforming existing individual human labels.",
+    "tags": [
+      "Computer vision",
+      "Satellite imagery",
+      "Python"
+    ],
+    "challenge": "Help a solar company identify viable rooftop locations for panel placement. The analysis needed to use available imagery and building records to distinguish suitable rooftop areas from obstacles.",
+    "approach": [
+      "Combined satellite images with official building footprints, bringing the visual information about each roof together with records of its outline. This provided the inputs for identifying viable areas within the rooftop.",
+      "Developed a computer vision solution for rooftop obstacle detection and solar placement assessment. The initial milestone was delivered in two weeks and evaluated against existing individual human labels."
+    ],
+    "outcomes": [
+      "Delivered the initial project milestone within two weeks.",
+      "The initial milestone outperformed existing individual human labels.",
+      "Provided a computer vision approach to identifying rooftop locations suitable for solar installation."
+    ],
+    "source": "cv",
+    "client_id": "solar-monkey"
+  },
+  {
+    "id": "telecom-product-recommendations",
+    "title": "Telecom product recommendations",
+    "category": "predictive",
+    "sector": "Telecommunications",
+    "dates": "2018–2020",
+    "organization": "Upper Delta",
+    "description": "A personalized recommendation system for telecom upgrades and bundles, combining customer behavior with product characteristics to support upsell campaigns.",
+    "result": "28% increase in average revenue per user (ARPU).",
+    "tags": [
+      "Recommendations",
+      "Machine learning",
+      "A/B testing",
+      "Python"
+    ],
+    "challenge": "Improve upsell decisions for existing telecom customers by identifying relevant upgrades and bundles for each customer. Recommendations needed to reflect how customers used their services as well as the products and price points available to them.",
+    "approach": [
+      "Built a content-based recommendation system from scratch, covering offers such as additional voice cards, mobile data, and premium TV channels. The approach considered the relationship between customer information and the characteristics of the products being recommended.",
+      "Combined product usage, billing information, previous customer interactions, and demographics with product features and prices. This brought several aspects of the customer relationship into the decision about which offer to recommend.",
+      "Evaluated the recommendations against the previous marketing strategy through A/B tests. The comparison measured the effect on average revenue per user, linking the recommendation work to the commercial outcome of the campaigns."
+    ],
+    "outcomes": [
+      "A/B tests showed a statistically significant improvement over the previous strategy.",
+      "Achieved a 28% increase in average revenue per user (ARPU).",
+      "Delivered personalized upgrade and bundle recommendations to support upsell marketing decisions."
+    ],
+    "source": "cv-showcase",
+    "client_id": "nos",
+    "additional_categories": [
+      "recommendations"
+    ]
+  },
+  {
+    "id": "device-recommendations",
+    "title": "Mobile device recommendations",
+    "category": "predictive",
+    "sector": "Telecommunications",
+    "dates": "",
+    "organization": "Upper Delta",
+    "description": "Mobile phone upgrade recommendations informed by network usage and purchase history, connecting customer behavior with the choice of device offer.",
+    "result": "2.3× higher conversion among selected clients.",
+    "tags": [
+      "Recommendations",
+      "Customer analytics",
+      "Machine learning"
+    ],
+    "challenge": "Identify relevant mobile phone upgrades for existing customers. The recommendation approach needed to account for both how customers used the network and their history of device purchases.",
+    "approach": [
+      "Used network usage and past purchases together to inform mobile phone upgrade recommendations. The two inputs brought current usage behavior and historical buying information into the selection of an offer.",
+      "Applied the recommendations to a selected customer group and measured conversion. This connected the recommendation approach with the customers’ response to the upgrade offers."
+    ],
+    "outcomes": [
+      "Achieved 2.3× higher conversion among selected clients.",
+      "Delivered mobile phone upgrade recommendations informed by both usage and purchase history."
+    ],
+    "source": "showcase",
+    "client_id": "nos",
+    "additional_categories": [
+      "recommendations"
+    ]
+  },
+  {
+    "id": "churn-prediction",
+    "title": "Customer churn prediction",
+    "category": "predictive",
+    "sector": "Telecommunications",
+    "dates": "2018–2020",
+    "organization": "Upper Delta",
+    "description": "A telecom churn model combining customer behavior, complaints, and market context to identify the customers most likely to leave.",
+    "result": "The highest-risk 10% of customers were 3× more likely to churn over the following 10 months.",
+    "tags": [
+      "Churn prediction",
+      "Predictive analytics",
+      "Customer retention"
+    ],
+    "challenge": "Identify customers likely to leave before they churn, so retention efforts can focus on the customers at greatest risk. The model needed to bring together information about service usage, customer experience, and the wider market.",
+    "approach": [
+      "Combined product usage, complaints, market information, and demographics to predict churn risk. This incorporated both behavioral signals and information about the customer’s experience and circumstances.",
+      "Ranked customers by predicted risk and evaluated the highest-risk segment over the following ten months. Focusing on the top 10% made it possible to assess how effectively the model concentrated likely churners into a group that could be prioritized for retention.",
+      "Continuously delivered high-risk customer lists to the churn-prevention team, connecting the model’s predictions with the team’s ongoing retention workflow."
+    ],
+    "outcomes": [
+      "The highest-risk 10% of customers were 3× more likely to churn over the following ten months.",
+      "Continuously supplied the churn-prevention team with high-risk customer lists for proactive follow-up."
+    ],
+    "source": "showcase",
+    "client_id": "nos",
+    "related_project": {
+      "id": "telecom-product-recommendations",
+      "before": "Identifying who needs attention is the first step toward deciding what to do next. The related ",
+      "after": " project illustrates the prescriptive side of next-best-action decisions: using customer and product information to recommend a relevant offer. This complements churn prediction by informing the choice of intervention, alongside the identification of customers at risk."
+    }
+  },
+  {
+    "id": "call-center-optimization",
+    "title": "Call center optimization",
+    "category": "predictive",
+    "sector": "Contact centers",
+    "dates": "",
+    "organization": "Strategic Dialing",
+    "description": "An outbound call optimization system combining predictive contact timing with call-order planning, integrated with dialers and operational dashboards.",
+    "result": "33% higher end-to-end sales, 32% fewer failed contact attempts, and 15% more clients reached.",
+    "tags": [
+      "Machine learning",
+      "Optimization",
+      "AWS",
+      "Apache Spark"
+    ],
+    "challenge": "Improve outbound campaign performance by choosing when to contact each customer and in what order to place calls. The strategy needed to account for individual contact patterns while respecting agent capacity, schedules, and the operation’s business goals.",
+    "approach": [
+      "Developed predictive contact timing using sociodemographic information and the history of previous call attempts. Additional inputs included product usage, geographic information, and contact preferences, supporting a prediction of which calls were likely to succeed.",
+      "Combined those predictions with a global optimization process to define the order of calls across the campaign. The planning considered campaign objectives, such as client reach and right-party answer rates, together with the constraints of the operation.",
+      "Integrated with partner systems and databases to collect the required information and deliver call priorities as daily lists or through an API. Dashboards monitored system operation alongside the final business metrics.",
+      "Developed the product from proof of concept to production, including infrastructure, ETL pipelines, models, and dashboards. Unit and integration tests, code reviews, linters, and CI/CD supported delivery and code quality."
+    ],
+    "outcomes": [
+      "A concurrent A/B test at a Portuguese call center showed a 33% increase in end-to-end sales.",
+      "The same test showed 32% fewer failed contact attempts and a 15% increase in clients reached.",
+      "Delivered an integrated production workflow spanning data collection, predictive models, call ordering, and performance monitoring."
+    ],
+    "source": "cv-strategic",
+    "client": "A Portuguese call center running outbound marketing campaigns, with performance measured through contact success, customer reach, and end-to-end sales."
+  }
+]
