@@ -25,7 +25,7 @@ if (filters) {
 const heroWord = document.querySelector('[data-hero-word]');
 if (heroWord) {
   const hero = heroWord.closest('.hero');
-  const words = ['production', 'success', 'quality', 'efficiency'];
+  const words = ['production', 'performance', 'reliability', 'scale', 'impact'];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let wordIndex = 0;
   let length = words[0].length;
@@ -46,6 +46,7 @@ if (heroWord) {
       if (length === words[wordIndex].length) phase = 'hold';
     }
     heroWord.textContent = words[wordIndex].slice(0, length) + (phase === 'hold' ? '.' : '');
+    heroWord.parentElement.toggleAttribute('data-holding', phase === 'hold');
     timer = setTimeout(tick, phase === 'hold' ? 2400 : length === 0 ? 250 : phase === 'delete' ? 55 : 95);
   }
 
@@ -62,6 +63,7 @@ if (heroWord) {
     } else if (running) {
       timer = setTimeout(tick, phase === 'hold' ? 2400 : 95);
     }
+    heroWord.parentElement.toggleAttribute('data-holding', phase === 'hold');
   }
 
   const observer = new IntersectionObserver(entries => {
