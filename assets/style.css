@@ -177,7 +177,7 @@ button { font: inherit; }
   .site-nav .nav-contact { padding: 9px 12px; }
   .hero { margin-top: 20px; padding: 44px 28px 32px; }
   .hero h1 { margin-bottom: 32px; font-size: clamp(2rem, 7cqw, 4.5rem); }
-  .hero h1 em { margin-top: 14px; }
+  .hero h1 em { margin-top: 0; }
   .hero-intro { font-size: 1.1875rem; line-height: 1.6; }
   .hero-actions { gap: 20px; }
   .featured-projects { grid-template-columns: 1fr; }
