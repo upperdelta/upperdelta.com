@@ -1,8 +1,9 @@
 # Upper Delta
 
 Static portfolio and consultancy website for [upperdelta.com](https://upperdelta.com).
-The original Upper Delta logo is preserved. The design follows the editorial
-style of [João Rafael’s CV](https://jprafael.com/).
+The original Upper Delta logo is preserved. The design pairs blue and charcoal
+with upright typography and a white background. Space Grotesk is
+self-hosted; its Open Font License is included in `assets/fonts/`.
 
 ## Build and preview
 

@@ -26,6 +26,8 @@ def page(path, title, description, body, prefix=""):
         "title": escape(title), "description": escape(description),
         "canonical": escape(canonical), "prefix": prefix,
         "body": body, "year": datetime.now().year,
+        "body_class": "homepage" if path == "index.html" else "",
+        "theme_color": "#ffffff",
     }))
 
 

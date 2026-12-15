@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{title}}</title>
   <meta name="description" content="{{description}}">
-  <meta name="theme-color" content="#fcfcf9">
+  <meta name="theme-color" content="{{theme_color}}">
   <link rel="canonical" href="{{canonical}}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{title}}">
@@ -15,10 +15,11 @@
   <meta property="og:image:alt" content="Upper Delta logo">
   <link rel="icon" href="{{prefix}}favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="{{prefix}}assets/apple-touch-icon.png">
+  <link rel="preload" href="{{prefix}}assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{prefix}}assets/style.css">
   <script src="{{prefix}}assets/site.js" defer></script>
 </head>
-<body>
+<body class="{{body_class}}">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="site-header">
